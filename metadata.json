@@ -1,0 +1,8 @@
+{
+  "name": "Copy of StudyMate AI",
+  "description": "An AI-powered educational platform for Indian students (CBSE, ICSE, State Boards) Class 6-12, offering instant math problem solving, Q&A, and study materials.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
